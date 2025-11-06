@@ -8,7 +8,7 @@ const Home = () => {
       <View style={styles.body}>
         <View style={styles.section1}></View>
         <View style={styles.section2}></View>
-        <View style={styles.section3}></View>
+ 
       </View>
       <View style={styles.footer}></View>
     </View>
@@ -22,9 +22,11 @@ const styles = StyleSheet.create({
   container: {
      flex: 1,
      backgroundColor: '#fff',
+    
   },
   header: {
-    backgroundColor:"blue",
+    backgroundColor:"#8f7772ff",
+     backgroundImage: 'linear-gradient(to bottom, #ffcccc, #ccffcc, #ac0730ff)',
     flex: 1,
   },
   body: {
@@ -39,10 +41,6 @@ const styles = StyleSheet.create({
   section2: {
     flex: 1,
     backgroundColor: '#d0d0d0',
-  },
-  section3: {
-    flex: 1,
-    backgroundColor: '#c0c0c0',
   },
   footer: {
     backgroundColor: "green",
