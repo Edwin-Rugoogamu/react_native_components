@@ -1,14 +1,15 @@
-import { Stack } from "expo-router";
 import "@/global.css";
-import { SafeAreaView } from "react-native-safe-area-context";
+import { Stack } from "expo-router";
+
+import { GluestackUIProvider } from "@/components/ui/gluestack-ui-provider";
 
 export default function RootLayout() {
   return (
-  
+    <GluestackUIProvider mode="light">
       <Stack>
         <Stack.Screen name="index" options={{ headerShown: false }} />
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       </Stack>
-   
+    </GluestackUIProvider>
   );
 }
